@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7f92f65ae75123d41a80fbd75ad7a937, type: 3}
+  m_Name: Uncommon_EyeContact
+  m_EditorClassIdentifier: 
+  cardName: Eye Contact
+  cardImage: {fileID: 1751807202786017888, guid: 7ae946ef77f220c4d9cc8bb4aef51b24, type: 3}
+  cardType: 0
+  rarity: 1
+  amount: 15
+  shieldDuration: 0
+  isOneRoundShield: 0
+  specialEffect: 1

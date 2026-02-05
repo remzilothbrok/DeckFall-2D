@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7f92f65ae75123d41a80fbd75ad7a937, type: 3}
+  m_Name: Uncommon_OblivionsArmor
+  m_EditorClassIdentifier: 
+  cardName: Oblivion's Armor
+  cardImage: {fileID: -7292637993758219141, guid: a05f3cf623e2b3240bc89d64b8419390, type: 3}
+  cardType: 1
+  rarity: 1
+  amount: 1000
+  shieldDuration: 0
+  isOneRoundShield: 1
+  specialEffect: 3

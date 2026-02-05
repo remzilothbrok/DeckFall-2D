@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7f92f65ae75123d41a80fbd75ad7a937, type: 3}
+  m_Name: Epic_LifeSteal
+  m_EditorClassIdentifier: 
+  cardName: Life Steal
+  cardImage: {fileID: 4481166893143591850, guid: f962ade6fd7f8da4899071c1a071d23a, type: 3}
+  cardType: 2
+  rarity: 3
+  amount: 20
+  shieldDuration: 0
+  isOneRoundShield: 0
+  specialEffect: 8
