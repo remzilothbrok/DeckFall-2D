@@ -1,4 +1,0 @@
-repository "cardgame2D/cardgame2D@18967764904123@cloud"
-  path "/"
-    br "/main"
-    co "/main"
