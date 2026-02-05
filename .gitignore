@@ -9,6 +9,8 @@
 .DS_Store
 .vscode/
 .idea/
+.plastic/
+.plastic
 
 *.csproj
 *.sln
